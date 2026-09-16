@@ -1,0 +1,183 @@
+# Copyright (C) 2026 Vincenzo Luongo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP ShrtFly Integration 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shrtfly-"
+"integration\n"
+"POT-Creation-Date: 2026-09-16T11:39:24+00:00\n"
+"PO-Revision-Date: 2026-09-16 13:20+0200\n"
+"Last-Translator: Vincenzo Luongo\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: shrtfly-integration\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "WP ShrtFly Integration"
+msgstr "WP ShrtFly Integration"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://wordpress-plugins.luongovincenzo.it/plugin/shrtfly-integration"
+msgstr "https://wordpress-plugins.luongovincenzo.it/plugin/shrtfly-integration"
+
+#. Description of the plugin
+#: index.php
+msgid ""
+"Earn from the outgoing links of your site with the ShrtFly Full Page Script."
+msgstr ""
+"Guadagna dai link in uscita del tuo sito con il Full Page Script di ShrtFly."
+
+#. Author of the plugin
+#: index.php
+msgid "Vincenzo Luongo"
+msgstr "Vincenzo Luongo"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://www.luongovincenzo.it/"
+msgstr "https://www.luongovincenzo.it/"
+
+#: index.php:74
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: index.php:130 index.php:131
+msgid "ShrtFly Settings"
+msgstr "Impostazioni ShrtFly"
+
+#. translators: %s: comma-separated list of the rejected domains
+#: index.php:175
+#, php-format
+msgid "Invalid domain names found: %s"
+msgstr "Nomi di dominio non validi: %s"
+
+#: index.php:223
+msgid "WP ShrtFly Integration Settings"
+msgstr "Impostazioni di WP ShrtFly Integration"
+
+#: index.php:230
+msgid "ShrtFly Integration"
+msgstr "Integrazione ShrtFly"
+
+#: index.php:234
+msgid "Active"
+msgstr "Attiva"
+
+#: index.php:236
+msgid "Inactive"
+msgstr "Non attiva"
+
+#: index.php:249
+msgid "General Settings"
+msgstr "Impostazioni generali"
+
+#: index.php:253
+msgid "Integration Enabled"
+msgstr "Integrazione attiva"
+
+#: index.php:263
+msgid "AMPforWP Integration"
+msgstr "Integrazione AMPforWP"
+
+#: index.php:273
+msgid "Ads Type"
+msgstr "Tipo di annunci"
+
+#: index.php:276
+msgid "Mainstream"
+msgstr "Mainstream"
+
+#: index.php:276
+msgid "Adult"
+msgstr "Adulti"
+
+#: index.php:288
+msgid "API Configuration"
+msgstr "Configurazione API"
+
+#: index.php:292
+msgid "API Token"
+msgstr "Token API"
+
+#: index.php:294
+msgid "Enter your ShrtFly API token"
+msgstr "Inserisci il tuo token API di ShrtFly"
+
+#: index.php:296
+msgid "Configured"
+msgstr "Configurato"
+
+#: index.php:298
+msgid "Required"
+msgstr "Obbligatorio"
+
+#. translators: %s: link to the ShrtFly Developer API page
+#: index.php:304
+#, php-format
+msgid "Get your API token from the %s page."
+msgstr "Trovi il tuo token API nella pagina %s."
+
+#: index.php:305
+msgid "ShrtFly Developer API"
+msgstr "Developer API di ShrtFly"
+
+#: index.php:319
+msgid "Domain Management"
+msgstr "Gestione domini"
+
+#: index.php:323
+msgid "Domain Mode"
+msgstr "Modalità domini"
+
+#: index.php:326
+msgid "Include"
+msgstr "Includi"
+
+#: index.php:326
+msgid "Exclude"
+msgstr "Escludi"
+
+#: index.php:328
+msgid ""
+"Include converts only the links to the listed domains. Exclude converts "
+"every link except those to the listed domains."
+msgstr ""
+"Includi converte solo i link verso i domini elencati. Escludi converte tutti "
+"i link tranne quelli verso i domini elencati."
+
+#: index.php:333
+msgid "Domains List"
+msgstr "Elenco domini"
+
+#: index.php:335
+msgid "example.com, test.org, *.sample.net"
+msgstr "example.com, test.org, *.sample.net"
+
+#: index.php:336
+msgid "Comma-separated list of domains. Wildcards supported (*.example.com)."
+msgstr ""
+"Domini separati da virgola. Sono supportati i caratteri jolly (*.example."
+"com)."
+
+#: index.php:338
+msgid "View demo domains"
+msgstr "Mostra domini di esempio"
+
+#: index.php:339
+msgid "Demo domains"
+msgstr "Domini di esempio"
+
+#: index.php:347
+msgid "Save Settings"
+msgstr "Salva impostazioni"
+
+#: index.php:354
+msgid "Plugin Page"
+msgstr "Pagina del plugin"
